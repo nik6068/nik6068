@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Nikita
 
-<!--
-**nik6068/nik6068** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Information Technology Student
 
-Here are some ideas to get you started:
+I'm passionate about Software Development, AI, Cloud Computing and Cyber Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- Python
+- Java
+- SQL
+- Git & GitHub
+- Cloud Computing
+- AI
+
+### 🛠 Skills
+- Python
+- Java
+- SQL
+- HTML
+- CSS
+
+### 🎯 Goals
+- Become a Software Engineer
+- Build Real Projects
+- Contribute to Open Source
+
+### 📫 Connect with Me
+- GitHub: https://github.com/nik6068
